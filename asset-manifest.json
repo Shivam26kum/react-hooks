@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-hooks/static/css/main.8cca942d.css",
+    "main.js": "/react-hooks/static/js/main.4fff8ece.js",
+    "index.html": "/react-hooks/index.html",
+    "main.8cca942d.css.map": "/react-hooks/static/css/main.8cca942d.css.map",
+    "main.4fff8ece.js.map": "/react-hooks/static/js/main.4fff8ece.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8cca942d.css",
+    "static/js/main.4fff8ece.js"
+  ]
+}
